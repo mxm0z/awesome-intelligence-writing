@@ -201,6 +201,7 @@
 | [Threat Intelligence Writing](https://school.threatintel.academy/courses/cti-writing) | Threat Intelligence Academy |
 | [Reporting for Analysts](https://i-intelligence.eu/courses/reporting-for-analysts) | I-Intelligence |
 | [Analytic Writing, Reporting, Briefs, and Dissemination](https://treadstone71.com/index.php/cyber-intelligence-training/analytic-writing) | Treadstone71 |
+| [CTI Reporting & Briefing](https://ctiacademy.io/learning-paths/cti-reporting-briefing) | CTI Academy |
 
 ### Government Training (FedLearn)
 
